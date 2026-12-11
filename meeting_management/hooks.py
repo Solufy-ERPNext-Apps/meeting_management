@@ -98,6 +98,11 @@ has_permission = {
 #	"Role": "home_page"
 # }
 
+
+code_only_modules = {
+    "Meeting Management": ["Task and Meeting Management"]
+}
+
 # Generators
 # ----------
 
